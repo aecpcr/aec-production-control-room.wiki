@@ -18,8 +18,12 @@
 <tr>
 <th>Authors:</th> <td>Luke Allen, James Connolly, Manikandan Periasamy & Alex Beaumont</td>
 </tr>
-tr {
+<tr>
 <th>Reviewed By:</th> <td>See the Distribution List</td>
+</tr>
+<tr>
 <th>Authorised By:</th> <td>See Approval List</td>
-}
-Published Release History
+</tr>
+</table>
+
+# Published Release History
