@@ -27,3 +27,7 @@
 </table>
 
 # Published Release History
+Version	Date	Author	Approved By	Reason for Change
+0.3	01/05/2020	Luke Allen		
+0.4	03/06/2020	Luke Allen		
+				
