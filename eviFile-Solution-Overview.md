@@ -31,3 +31,45 @@ Version	Date	Author	Approved By	Reason for Change
 0.3	01/05/2020	Luke Allen		
 0.4	03/06/2020	Luke Allen		
 				
+
+Contents
+
+1	Document Introduction	5
+1.1	Project overview	5
+1.2	Solutions Architecture	6
+1.3	Document Purpose	7
+2	Related Documentation	8
+3	Solution Design	9
+3.1	Assumptions	9
+3.2	Dependencies	9
+3.3	Considerations outside the scope of the project	10
+3.4	Logical Application Flows	11
+3.4.1	eviFile - Current State	11
+3.5	Composite Design	11
+3.5.1	Communication Protocols	11
+3.5.2	3D Repo Systems	12
+3.5.3	Mission Room Systems	12
+3.5.4	eviFile Systems	12
+3.5.5	Frequency and duration	14
+3.6	Data Architecture	15
+3.6.1	Data Stores	15
+3.6.2	Data Quality	15
+3.6.3	Information Classification	15
+3.6.4	Database naming conventions	15
+3.6.5	Data lifecycle	16
+3.6.6	Data locations	16
+3.7	Key User Stories	16
+4	The end to end PPC Process (As-is)	22
+5	Security and Access Control	23
+5.1	Interface Security	23
+5.2	Authentication	23
+5.3	Audits, Logs and Monitoring	23
+5.4	Access Control	23
+6	Build and Deployment	24
+6.1.1	Phase 1 – Requirements Discovery	24
+6.1.2	Phase 2 – Strategic Prototyping	24
+6.1.3	Phase 3 – Blueprinting	25
+6.1.4	Phase 4 – Development	26
+6.1.5	Phase 5 – Support, Training, and Expansion	29
+
+
