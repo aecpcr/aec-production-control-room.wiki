@@ -33,8 +33,8 @@ Version	Date	Author	Approved By	Reason for Change
 				
 
 # Contents
+<a href="#Document Introduction">1	Document Introduction	5</a>
 
-<p>1	Document Introduction	5</p>
 <p>1.1	Project overview	5</p>
 <p>1.2	Solutions Architecture	6</p>
 <p>1.3	Document Purpose	7</p>
