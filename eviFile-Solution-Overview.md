@@ -35,12 +35,13 @@ Version	Date	Author	Approved By	Reason for Change
 # Contents
 <a href="#Document Introduction">1	Document Introduction	5</a><p>
 <a href="#Project overview">1.1	Project overview	5</a> <p>
-<a href="#1.2	Solutions Architecture6"> 1.2	Solutions Architecture	6</a></p>
+<a href="#Solutions Architecture"> 1.2	Solutions Architecture	6</a></p>
 <p><a href="#Document Purpose">1.3	Document Purpose	7 </a> <p>
 
-<p><a href="#Related Documentation">2	Related Documentation	8 </a><p>
-<a href="#Solution Design">3	Solution Design	9 </a> <p>
+<h2><p><a href="#Related Documentation">2	Related Documentation	8 </a><p></h2>
+
+<h2><p><a href="#Solution Design">3	Solution Design	9 </a> <p></h2>
 <a href="#Assumptions">3.1	Assumptions	9 </a> <p>
-<a href="#"> </a> <p>
-<a href="#"> </a> <p>
-<a href="#"> </a> <p>
+<a href="#Dependencies">3.2	Dependencies	9 </a> <p>
+<a href="#Considerations outside the scope of the project">3.3	Considerations outside the scope of the project	10 </a> <p>
+<a href="#Logical Application Flows">3.4	Logical Application Flows	11 </a> <p>
