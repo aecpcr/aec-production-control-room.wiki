@@ -46,6 +46,20 @@ Version	Date	Author	Approved By	Reason for Change
 <a href="#Considerations outside the scope of the project">3.3	Considerations outside the scope of the project	10 </a> <p>
 <a href="#Logical Application Flows">3.4	Logical Application Flows	11 </a> <p>
 
+<a href="#eviFile - Current State">3.4.1	eviFile - Current State	11 </a> <p>
+<a href="#">3.5	Composite Design	11</a> <p>
+<a href="#">3.5.1	Communication Protocols	11</a> <p>
+<a href="#">3.5.2	3D Repo Systems	12</a> <p>
+<a href="#">3.5.3	Mission Room Systems	12</a> <p>
+<a href="#">3.5.4	eviFile Systems	12</a> <p>
+<a href="#">3.5.5	Frequency and duration	14</a> <p>
+<a href="#">3.6	Data Architecture	15</a> <p>
+<a href="#">3.6.1	Data Stores	15</a> <p>
+<a href="#">3.6.2	Data Quality	15</a> <p>
+<a href="#">3.6.3	Information Classification	15</a> <p>
+<a href="#">3.6.4	Database naming conventions	15</a> <p>
+<a href="#"></a> <p>
+<a href="#"></a> <p>
 <a href="#"></a> <p>
 <a href="#"></a> <p>
 <a href="#"></a> <p>
