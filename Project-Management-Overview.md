@@ -1,7 +1,8 @@
 ## Project Management Knowledge Areas
 ### Project Integration Management
 Project Integration Management includes the processes and activities needed to identify, define, combine, unify, and coordinate the various processes and project management activities within the Project Management Process Groups.
-### Project Scope ManagementProject Scope Management includes the processes required to ensure that the project includes all the work required, and only the work required, to complete the project successfully.
+### Project Scope Management
+Project Scope Management includes the processes required to ensure that the project includes all the work required, and only the work required, to complete the project successfully.
 ### Project Time Management
 Project Time Management includes the processes required to manage the timely completion of the project.
 ### Project Cost Management
