@@ -78,3 +78,43 @@ A work package at the activity level is a task that:
 * can be completed in accordance with one of the heuristics defined above;
 * produces a deliverable which is measurable; and
 * forms a unique package of work which can be outsourced or contracted out.
+
+https://en.wikipedia.org/wiki/Work_breakdown_structure
+
+## Control Account (CA)
+Control accounts are management control points at which budgets and actual costs are compared to earned value. Control accounts will be located at key management points in the work breakdown structure.
+
+Earned Value Management Handbook, Published by the Association for Project Management in March 2013 suggests that a control account:
+
+‘…will normally comprise a number of WPs (work packages), although in some cases a control account may be a single work package. Each work package should have the following attributes:
+
+* a defined scope of work;
+* information on measure of achievement;
+* traceability up through the WBS;
+* a budget;
+* details of assignment of responsibility;
+* start and finish dates.’ 
+
+![](https://raw.githubusercontent.com/mosment3DRepo/images/master/6a00d8341ca4d953ef0147e09f0af4970b-800wi.png)
+
+_Figure demonstrating the intersection between OBS (left) and WBS (Top)_
+
+https://www.designingbuildings.co.uk/wiki/Control_account
+
+## Work Package
+A work package is the smallest unit of a Work Breakdown Structure. When preparing a Work Breakdown Structure using the decomposition technique, deliverables are generally broken down into smaller, more manageable chunks of work.
+
+This process of deconstruction continues until the deliverables are small enough to be considered work packages. Each of these packages should be small enough to help the Project Manager estimate the duration and the cost. Work packages can be scheduled, cost estimated, monitored, and controlled.
+
+By breaking a project down into work packages, the development of Work Breakdown Structures becomes easier—and project managers will have a finer level of control over assignments.
+
+Other benefits include:
+
+* Work packages allow for simultaneous work to be done on different components of a project in parallel by multiple teams. Each team follows the tasks defined for the work package and completes them by the specified deadline.
+* Once the teams have finished their individual work packages, the entire project comes together with seamless integration. Completion of a work package is most often overseen by a specific person: a manager, supervisor, a team lead, or a designated team member.
+* Even though costs are estimated at an activity level, these cost estimates are aggregated to the work package level, where they are measured, managed, and controlled.
+* For each work package, we can determine the direct labor costs, the direct costs for material, equipment, travel, contractual services, and other non-personal resources, as well as the indirect costs associated with each of these work packages.
+
+The individual costs of all the work packages are then aggregated to arrive at the authorized cost baseline or the authorized budget for the project.
+
+https://www.simplilearn.com/project-scope-management-work-package-article
