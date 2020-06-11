@@ -118,3 +118,4 @@ Other benefits include:
 The individual costs of all the work packages are then aggregated to arrive at the authorized cost baseline or the authorized budget for the project.
 
 https://www.simplilearn.com/project-scope-management-work-package-article
+
