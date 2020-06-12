@@ -33,3 +33,5 @@ https://leanconstructionblog.com/What-is-the-Last-Planner-System.html
 
 ### Useful Resources
 https://leanconstruction.org.uk/wp-content/uploads/2018/10/Alan-Mossman-Last-Planner.pdf
+
+https://www.youtube.com/watch?v=EV1NKdkj2qo
