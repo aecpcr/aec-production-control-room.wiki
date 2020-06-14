@@ -132,11 +132,8 @@ This section provides a visual summary of existing technical solutions and the p
     
 ### 3.4.1 eviFile - Current State
 
-###
 
-<img src="/images/eviFile_Current State.png"> 
-
-##
+<img src="aec-production-control-room/image/eviFile_Current%20State.png"> 
 
   
 ## 3.5 Composite Design
