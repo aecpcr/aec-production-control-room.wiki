@@ -73,6 +73,13 @@ The purpose of this document is to:
 
 ## Document Title
 
+<table>
+<thead>
+<tr>
+<th>Document Title</th> <td>Functional Requirements Specification</td></tr>
+<tr>
+
+
  | Document Link | Document Purpose |
 | --- | --- | --- |
 | Functional Requirements Specification | To be added | Functional Requirements and logical definition of data.
