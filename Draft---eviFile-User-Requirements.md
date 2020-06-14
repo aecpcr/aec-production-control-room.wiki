@@ -163,20 +163,18 @@ The systems and technologies which need to interact for this integration are:
 
 eviFile Architecture – Component Ecosystem
 
-![](RackMultipart20200610-4-1ofz1vc_html_e59076ce2e68f6d9.png)
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Component%20Ecosystem.png)
 
 eviFile Architecture – High Level
 
-![](RackMultipart20200610-4-1ofz1vc_html_9c065a8c95cc37fc.png)
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Architecture%20%E2%80%93%20High%20Level.png)
 
 Current State - Integrations
-
-![](RackMultipart20200610-4-1ofz1vc_html_57b58af9fd8a2677.png)
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Current%20State%20-%20Integrations.png)
 
 Future State - Integrations
 
-![](RackMultipart20200610-4-1ofz1vc_html_55a12d68dd321612.png)
-
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Future%20State%20-%20Integrations.png)
     
 ### 3.5.5 Frequency and duration
 
