@@ -134,7 +134,7 @@ This section provides a visual summary of existing technical solutions and the p
 
 ###
 
-<img src="image/.png "width=
+<img src="/images/eviFile_Current State.png"> 
 
 ##
 
