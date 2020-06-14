@@ -71,8 +71,8 @@ The purpose of this document is to:
 
 # 2. Related Documentation
 
-|
 ## Document Title
+
  | Document Link | Document Purpose |
 | --- | --- | --- |
 | Functional Requirements Specification | To be added | Functional Requirements and logical definition of data.
@@ -86,13 +86,13 @@ The purpose of this document is to:
 | Unit Test Confirmation | To be added | Handover document from developers to the Test Team, verifying which unit tests were performed or missed.
  |
 
-1.
-# Solution Design
+
+# 3. Solution Design
 
 This section details the required flow, components and behaviour necessary to satisfy the functional and non-functional requirements. Assumptions and dependencies are listed to provide context to what informed the technical design.
 
-  1.
-## Assumptions
+  
+## 3.1 Assumptions
 
 There are assumptions that:
 
@@ -105,8 +105,8 @@ There are assumptions that:
 - User will have the permission to export all data through PowerBI as the principal reporting tool
 - All reports will be configured manually for every new client account created and can be customised for each demonstrator (TBC)
 
-  1.
-## Dependencies
+  
+## 3.2 Dependencies
 
 This AEC demonstrator solution is dependent upon:
 
@@ -116,18 +116,18 @@ This AEC demonstrator solution is dependent upon:
 
 Hardware &amp; Software specification questions
 
-  1.
-## Considerations outside the scope of the project
+  
+## 3.3 Considerations outside the scope of the project
 
 - Further feature developments not already within scope of each product&#39;s current production capability
 
-  1.
-## Logical Application Flows
+  
+## 3.4 Logical Application Flows
 
 This section provides a visual summary of existing technical solutions and the proposed future state.
 
-    1.
-### eviFile - Current State
+    
+### 3.4.1 eviFile - Current State
 
 ###
 
@@ -135,24 +135,24 @@ This section provides a visual summary of existing technical solutions and the p
 
 ##
 
-  1.
-## Composite Design
+  
+## 3.5 Composite Design
 
 This section details the communication methods, file formats, 3rd party systems, sequence of data transfers, and error handling or communication breakdowns between systems. The intent is to describe the interactions and dependencies between systems.
 
-    1.
-### Communication Protocols
+    
+### 3.5.1 Communication Protocols
 
 Power BI uses REST API for integration. The communication flows as shown below
 
 ![](RackMultipart20200610-4-1ofz1vc_html_25d1f93f7fc7107b.png)
 
-    1.
-### 3D Repo Systems
-    2.
-### Mission Room Systems
-    3.
-### eviFile Systems
+    
+### 3.5.2 3D Repo Systems
+    
+### 3.5.3 Mission Room Systems
+    
+### 3.5.4 eviFile Systems
 
 The systems and technologies which need to interact for this integration are:
 
@@ -179,18 +179,18 @@ Future State - Integrations
 
 ![](RackMultipart20200610-4-1ofz1vc_html_55a12d68dd321612.png)
 
-    1.
-### Frequency and duration
+    
+### 3.5.5 Frequency and duration
 
 Each client will have a separate connected instance of both 3DRepo and eviFile as well as connectivity into a PowerBI reporting resource/database. Each reporting database will be updated on an ad-hoc basis dependent on client requirements. However, the report dataset in Power BI services will take minimum of 15 minutes to be refreshed.
 
-  1.
-## Data Architecture
+  
+## 3.6 Data Architecture
 
 This section details design decisions relating to storage and classification of the data used in the integration.
 
-    1.
-### Data Stores
+    
+###  Data Stores
 
 | Ref | Data Store Type | Product | Exists? | Purpose |
 | --- | --- | --- | --- | --- |
@@ -198,18 +198,18 @@ This section details design decisions relating to storage and classification of 
 | **2.** | Report Database | PostgreSQL | N | Holds Data for Power BI Reporting Services |
 | **3** | File | Excel | N | Report&#39;s Details Such as Workspace ID, Report ID, Application ID etc., |
 
-    1.
-### Data Quality
+    
+### 3.6.2 Data Quality
 
 Data Provided by the Reporting Database is taken to be accurate. The content in the report is dependent on the accuracy of the Reporting Database. This may require correction in Power BI Desktop later, if a field was out of context.
 
-    1.
-### Information Classification
+    
+### 3.6.3 Information Classification
 
 Please refer the company&#39;s data production policy.
 
-    1.
-### Database naming conventions
+    
+### 3.6.4 Database naming conventions
 
 The following conventions are suggested, subject to restrictions on filename length.
 
@@ -227,18 +227,18 @@ Composed of:
 - RPT- Report Database
 - MD-Main Database
 
-    1.
-### Data lifecycle
+    
+### 3.6.5 Data lifecycle
 
 To be added
 
-    1.
-### Data locations
+    
+### 3.6.6 Data locations
 
 To be added
 
-  1.
-## Key User Stories
+  
+## 3.7 Key User Stories
 
 This section covers the key user stories, systems and interactions that the proposed solution will cover to deliver the IUK Control Room
 
