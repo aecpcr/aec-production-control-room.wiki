@@ -143,7 +143,7 @@ This section details the communication methods, file formats, 3rd party systems,
 
 Power BI uses REST API for integration. The communication flows as shown below
 
-![](RackMultipart20200610-4-1ofz1vc_html_25d1f93f7fc7107b.png)
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Screenshot%202020-06-14%20at%2019.09.40.png)
 
     
 ### 3.5.2 3D Repo Systems
