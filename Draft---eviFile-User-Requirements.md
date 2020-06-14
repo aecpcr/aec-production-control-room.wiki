@@ -1,8 +1,7 @@
-1.
-# Document Introduction
+# 1. Document Introduction
 
-  1.
-## Project overview
+  
+## 1.1 Project overview
 
 The AEC Project Control Room is an Innovate UK grant funded project delivered in conjunction with our partner organisations Mace UK, 3DRepo, Mission Room, Imperial College London &amp; University College London.
 
@@ -25,7 +24,7 @@ A high number of parties involved in programmes and construction
 3. period for implementation before disbanding;
 4. Adversarial and contractual culture of the industry which prevents collaborative work.
 
-**Objectives**
+## **Objectives**
 
 AEC Production Control Rooms will deliver a single focal point for any project with data accessible anytime over the Internet. At a physical location within the site office, touch-enabled projectors (MissionRoom) will display comparable project metrics such as EIR and RFI Coordination (3DRepo); Health &amp; Safety (i3P SafetiBase); Evidence-based Task Management (eviFile); Business Intelligence (PowerBI); 4D Planning (Synchro); etc., (full list in Q2). With the help of academic partners UCL and Imperial College, the project will focus on presentation of data so that correct informed decisions can be made within the construction process early on. Internal and external industrial partners will provide three live construction projects onto which the approach will be demonstrated.
 
@@ -39,24 +38,26 @@ The main areas of focus will be:
 - Novel open source data aggregation and filtering interface by Mace, Costain and SMEs;
 - Academic research establishing the industry business model transformation required. Plus RoI, impact and case studies for business exploitation upon completion by UCL and Imperial College.
 
+<p>
+
 - Go Live 1 (GL1) in Sept 2020 – Delivering a pilot control room for client x
 - Go Live 2 (GL2) in Jan 2021 – Delivering a pilot control room for client y
 - Go Live 3 (GL3) in May 2021 – Delivering a pilot control room for client z
 - Publishing papers and exploitation plans for future Control Projects from July 2021
 
-  1.
-## Solutions Architecture
+  
+## 1.2 Solutions Architecture
 
 This document is designed to envision the end solution, connecting the capabilities available in the proposed software stack and solutions already taken to market by eviFile, 3DRepo and Mission Room.
 
 This document will also explore the gaps in these product offerings that are to be developed to meet the brief and satisfy the objectives agreed by Mace and the partners referenced above to provide the most effective solution possible. This process will also take into the account the different project parameters required to deliver against projects x, y &amp; z.
 
-Below is a high level overview of how the Control Room stack architecture will operate utilising current production ready solutions.
+Below is a high-level overview of how the Control Room stack architecture will operate utilising current production-ready solutions.
 
-The aim of this discovery document is to specify the art of the possible, the needs the solution will satisfy and also the delta which will be developed to bring these 3 distinct applications into a composite solution designed to deliver the demonstrator projects as well as provide a blueprint for future, &quot;digital ready projects&quot;.
+The aim of this discovery document is to specify the art of the possible, the needs the solution will satisfy and also the delta which will be developed to bring these 3 distinct applications into a composite solution designed to deliver the demonstrator projects as well as provide a blueprint for future, & quot;digital-ready projects&quot;
 
-  1.
-## Document Purpose
+  
+## 1.3 Document Purpose
 
 The purpose of this document is to:
 
@@ -67,8 +68,8 @@ The purpose of this document is to:
 - Identify the patterns appropriate to the solution
 - Specify the future roadmap of what needs to be developed to get the composite solution ready for delivery on the demonstrator programmes
 
-1.
-# Related Documentation
+
+# 2. Related Documentation
 
 |
 ## Document Title
