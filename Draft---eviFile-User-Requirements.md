@@ -226,47 +226,36 @@ Composed of:
     
 ### 3.6.5 Data lifecycle
 
-To be added
-
+<h6>To be added</h6>
     
 ### 3.6.6 Data locations
 
-To be added
+<h6>To be added</h6>
 
   
 ## 3.7 Key User Stories
 
 This section covers the key user stories, systems and interactions that the proposed solution will cover to deliver the IUK Control Room
 
-Scenario 1 - Designer
+## Scenario 1 - Designer
 
 1. BIM Models are implemented in 3DRepo and linked into eviFile - with all tasks aligned with the plans (4D planning)
 2. Designs are synched with eviFile and all design information is exchanged from the field through eviFile into 3DRepo to manage feedback and issue tracking
 3. Design changes are updated and versions maintained between eviFile and 3DRepo and the correct data transfer is configured
 4. All reports are updated on a daily basis in Power BI
 
-| **User Story ID** | **User Story Title** | **User Story Description** | **Notes** |
-| --- | --- | --- | --- |
-| US.001
- | Federate Model | Planner opens all the BIM models and federates them (most likely in Solibri or Navisworks or 3D Repo) | Creates and shares the model with the wider project team |
-| US.002 | Create Planning View | To connect the model to the plan and to deliver a 4D view of the programme | Through Synchro and potentially linked to BIM 360 field |
-| US.003 | Create Relevant Planning Activities | Map out the design with the plan to create a pre-construction and construction based view |
- |
-| US.004 | Export into a sub-plan and share | To deliver 2/6 and 8 week files for works to be completed via the construction manager | Delivering the key baseline priorities on a regular read to assess progress and re-adjust the main baseline |
-| US.005 | Exporting/Data Access | Data can be exported and shared with the team construction team based on priority tasks and keeping the programme on schedule | Providing an overview at any point in time of actual progress versus plan |
-| US.006 | Provide detailed design information in a visible tool | Enabling the construction team to work with the model to provide key guidance information, clash detection etc to avoid costly mistakes | Providing the control room with a linked 4D file, also connected with a real time field data collection tool, linked to both the model and the plan |
-| US.007 | Access to real-time progress reporting | The planner will require a real time view on activities as they progress in the field, from the Control Room. This will include progress metrics, digital evidence (pictures/video), Inspection test plans and quality issues, as they happen, linked to the model | Greater visibility will increase quality, speed up decision making &amp; subsequently increase productivity. This will also handle RFi and NCR&#39;s in real time |
-| US.008 | Track issues and remedial action required | As the user I want to flag so that all work carried out for an activity can be visible under a single model, linked to a WBS record. | The issue workflow will be measured and handled within the planning tool to ensure a value can be calculated on quality and against rework. |
-| US.009 | Activity Allocation | The design tool should be able to link to automated task allocation for data to be captured on a connected mobile device on site, providing a visual view of all key points of interest | To provide real time updates and data feeds, directly back into the design &amp; planning tool and reporting engine. |
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Scenario%201%20-%20Designer.png)
 
-**Scenario 2- Planner**
+## **Scenario 2- Planner**
 
 1. Project plans updated in Power Project/P6 on a weekly basis by the planner (updates are passed back into the plans from eviFile in advance of this).
 2. Plans are synched with eviFile for the following 4 weeks of activities, pushing activities to the right team members on site
-3. Work packages are completed and evidenced in eviFile and that information flows back into the plans in real time
+3. Work packages are completed and evidenced in eviFile and that information flows back into the plans in real-time
 4. All reports are updated on a daily basis in Power BI
 
-User Stories
+## User Stories
+
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Scenario%202-%20Planner.png)
 
 | **User Story ID** | **User Story Title** | **User Story Description** | **Notes** |
 | --- | --- | --- | --- |
@@ -275,23 +264,23 @@ User Stories
 | US.011 | Create Reports | The selected package should be able to show progress and produce reports around progress (s-curve), digital earned value and at an individual task level.. | This ensures that the project can be effectively managed and decisions can be made based on retrospectively analysed completion data, issues, resources available and priorities to meet the baseline. |
 | US.012 | Multiple User | The planning tool must have the capability to enable multiple users to view, edit and publish files to a web accessible location. | To provide complete visibility on current status of the project and to be displayed and reviewed in the control room |
 | US.013 | API accessible | The project data file MUST be web accessible through an API to enable other applications to securely connect to it and work with the data the project file contains. | Disparate versions of the same file stored on multiple computers is not an option. A single version of the plan/schedule is required |
-| US.014 | Exporting/Data Access | Activities and branches of the WBS will need to be linked or exported into third party applications such as eviFile/3DRepo. | To provide a coherent and interconnected project solution to drive the decision solution to be delivered by the Control Room |
+| US.014 | Exporting/Data Access | Activities and branches of the WBS will need to be linked or exported into third-party applications such as eviFile/3DRepo. | To provide a coherent and interconnected project solution to drive the decision solution to be delivered by the Control Room |
 | US.015 | Provide look ahead/behind data | There is a need to provide access to specific data cuts to power the planning process, such as 2/4/8 week look ahead files, used to do short to medium term task allocation and feedback. | The need to apply lessons learned, deviations to the base line as well as re-prioritising tasks based on issues, new findings and priorities is a key outcome of the Control Room |
-| US.016 | Access to real-time progress reporting | The planner will require a real time view on activities as they progress in the field, from the Control Room. This will include progress metrics, digital evidence (pictures/video), Inspection test plans and quality issues, as they happen. | Greater visibility will increase quality, speed up decision making &amp; subsequently increase productivity. |
-| US.017 | Track issues and remedial action required | As the user I want to flag further work or issues functionality so that all work carried out for an activity can be visible under a single linked WBS record. | The issue workflow will be measured and handled within the planning tool to ensure a value can be calculated on quality and against rework. |
-| US.018 | Activity Allocation | The planning tool should be able to create automated task allocation for data to be captured on a connected mobile device on site. | To provide real time updates and data feeds, directly back into the planning tool and reporting engine. |
+| US.016 | Access to real-time progress reporting | The planner will require a real time view on activities as they progress in the field, from the Control Room. This will include progress metrics, digital evidence (pictures/video), Inspection test plans and quality issues, as they happen. | Greater visibility will increase quality, speed up decision-making &amp; subsequently increase productivity. |
+| US.017 | Track issues and remedial action required | As the user, I want to flag further work or issues functionality so that all work carried out for an activity can be visible under a single linked WBS record. | The issue workflow will be measured and handled within the planning tool to ensure a value can be calculated on quality and against rework. |
+| US.018 | Activity Allocation | The planning tool should be able to create automated task allocation for data to be captured on a connected mobile device on-site. | To provide real-time updates and data feeds, directly back into the planning tool and reporting engine. |
 
-![](RackMultipart20200610-4-1ofz1vc_html_4630ce6285537193.png)
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Actor%3Aplanner%20-%20Luke%20Allen.png)
 
-![](RackMultipart20200610-4-1ofz1vc_html_6345001f2474412.png)
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Information%20Manager.png)
 
-![](RackMultipart20200610-4-1ofz1vc_html_4e9f8186952dfba.png)
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/design%20manager%3Acoordinator.png)
 
 Scenario 3 - Field User
 
 1. Field users receive their current work packages on the mobile app and can update and close down all active work packages through to completion of the task (linked to WBS codes)
-2. All evidence is captured and synched with the eviFile cloud platform to provide real time feedback and progress reporting
-3. All reports are updated in real time and managed through the web platform to best support remote working and real time reporting
+2. All evidence is captured and synched with the eviFile cloud platform to provide real-time feedback and progress reporting
+3. All reports are updated in real-time and managed through the web platform to best support remote working and real-time reporting
 
 ![](RackMultipart20200610-4-1ofz1vc_html_acf70e17ec5c38ae.gif)
 
