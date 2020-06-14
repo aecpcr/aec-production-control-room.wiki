@@ -357,7 +357,8 @@ A Client Admin user role should be used to grant permission to the users.
 
     
 ### 6.1.1 Phase 1 – Requirements Discovery
- ![](RackMultipart20200610-4-1ofz1vc_html_325436111148f70a.gif)
+
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Phase%201%20%E2%80%93%20Requirements%20Discovery%20.png)
 
 The eviFile BI team compiles requirements via interviews, to uncover areas where BI needs are not being met within the scope of a business intelligence environment. This may include surveys and interviews to understand reporting and analytical needs.
 
