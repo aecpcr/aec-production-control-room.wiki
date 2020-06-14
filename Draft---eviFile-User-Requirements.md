@@ -71,28 +71,24 @@ The purpose of this document is to:
 
 # 2. Related Documentation
 
-## Document Title
+
 
 <table>
 <thead>
 <tr>
-<th>Document Title</th> <td>Functional Requirements Specification</td></tr>
+<th><h3>Document Title</h3></th> <th><h3>Document Link</h3></th> <th><h3>Document Purpose</h3></th></tr>
 <tr>
+<th>Functional Requirements Specification</th> <th>To be added</th> <th>Functional Requirements and logical definition of data.</th> <tr>
 
+<th>Architectural Brief</th> <th>To be added</th> <th>An assessment of the business need and supporting technical information for the integration e.g. volumetrics.</th> <tr>
 
- | Document Link | Document Purpose |
-| --- | --- | --- |
-| Functional Requirements Specification | To be added | Functional Requirements and logical definition of data.
- |
-| Architectural Brief | To be added | An assessment of the business need and supporting technical information for the integration e.g. volumetrics.
- |
-| Technical Discovery Document | To be added | Technical analysis and findings where applicable for existing implementation. Used to inform technical and functional documents.
- |
-| Data Mappings Document | To be added | Spreadsheet containing mappings of source to target.
- |
-| Unit Test Confirmation | To be added | Handover document from developers to the Test Team, verifying which unit tests were performed or missed.
- |
+<th>Technical Discovery Document</th> <th>To be added</th> <th>Technical analysis and findings where applicable for existing implementation. Used to inform technical and functional documents</th> <tr>
 
+<th>Data Mappings Document</th> <th>To be added</th> <th>Spreadsheet containing mappings of source to target.</th><tr>
+
+<th>Unit Test Confirmation</th> <th>To be added</th> <th>Handover document from developers to the Test Team, verifying which unit tests were performed or missed.</th> <tr>
+
+</table>
 
 # 3. Solution Design
 
@@ -101,7 +97,7 @@ This section details the required flow, components and behaviour necessary to sa
   
 ## 3.1 Assumptions
 
-There are assumptions that:
+### There are assumptions that:
 
 - The purpose of this composite solution is to deliver against the key objectives of this Control Room demonstrator
 - 3DRepo will handle all of the visualisation of 3/4D Models through their cloud application
@@ -115,7 +111,7 @@ There are assumptions that:
   
 ## 3.2 Dependencies
 
-This AEC demonstrator solution is dependent upon:
+### This AEC demonstrator solution is dependent upon:
 
 - All interfaces and connections being available between all applications and associated connections and access points within each demonstrator site
 - All hardware and software minimum requirements can be met (see dedicated section below)
@@ -138,7 +134,7 @@ This section provides a visual summary of existing technical solutions and the p
 
 ###
 
-![](RackMultipart20200610-4-1ofz1vc_html_819705f578ca702f.gif)
+<img src="image/.png "width=
 
 ##
 
