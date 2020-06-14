@@ -257,23 +257,16 @@ This section covers the key user stories, systems and interactions that the prop
 
 ![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Scenario%202-%20Planner.png)
 
-| **User Story ID** | **User Story Title** | **User Story Description** | **Notes** |
-| --- | --- | --- | --- |
-| US.010
- | Create Project WBS | The planner needs to be able to utilise their preferred planning tool solution to create a WBS (Work Breakdown Structure) to cover the activities across an entire project. | Enables a complete, end-to-end view of all tasks that require completion across a baseline to ensure on time project delivery. This also includes estimates of each task and the ability to update actual time, costs &amp; materials required for each task. Provides a visual (Gannt view of the project from start to finish).. |
-| US.011 | Create Reports | The selected package should be able to show progress and produce reports around progress (s-curve), digital earned value and at an individual task level.. | This ensures that the project can be effectively managed and decisions can be made based on retrospectively analysed completion data, issues, resources available and priorities to meet the baseline. |
-| US.012 | Multiple User | The planning tool must have the capability to enable multiple users to view, edit and publish files to a web accessible location. | To provide complete visibility on current status of the project and to be displayed and reviewed in the control room |
-| US.013 | API accessible | The project data file MUST be web accessible through an API to enable other applications to securely connect to it and work with the data the project file contains. | Disparate versions of the same file stored on multiple computers is not an option. A single version of the plan/schedule is required |
-| US.014 | Exporting/Data Access | Activities and branches of the WBS will need to be linked or exported into third-party applications such as eviFile/3DRepo. | To provide a coherent and interconnected project solution to drive the decision solution to be delivered by the Control Room |
-| US.015 | Provide look ahead/behind data | There is a need to provide access to specific data cuts to power the planning process, such as 2/4/8 week look ahead files, used to do short to medium term task allocation and feedback. | The need to apply lessons learned, deviations to the base line as well as re-prioritising tasks based on issues, new findings and priorities is a key outcome of the Control Room |
-| US.016 | Access to real-time progress reporting | The planner will require a real time view on activities as they progress in the field, from the Control Room. This will include progress metrics, digital evidence (pictures/video), Inspection test plans and quality issues, as they happen. | Greater visibility will increase quality, speed up decision-making &amp; subsequently increase productivity. |
-| US.017 | Track issues and remedial action required | As the user, I want to flag further work or issues functionality so that all work carried out for an activity can be visible under a single linked WBS record. | The issue workflow will be measured and handled within the planning tool to ensure a value can be calculated on quality and against rework. |
-| US.018 | Activity Allocation | The planning tool should be able to create automated task allocation for data to be captured on a connected mobile device on-site. | To provide real-time updates and data feeds, directly back into the planning tool and reporting engine. |
+<p>
+<p>
 
 ![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Actor%3Aplanner%20-%20Luke%20Allen.png)
 
-![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Information%20Manager.png)
+<p>
 
+# Information Manager
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Information%20Manager.png)
+# Design Manager/Co-ordinator
 ![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/design%20manager%3Acoordinator.png)
 
 Scenario 3 - Field User
@@ -282,11 +275,7 @@ Scenario 3 - Field User
 2. All evidence is captured and synched with the eviFile cloud platform to provide real-time feedback and progress reporting
 3. All reports are updated in real-time and managed through the web platform to best support remote working and real-time reporting
 
-![](RackMultipart20200610-4-1ofz1vc_html_acf70e17ec5c38ae.gif)
-
-eviFile
-
- ![](RackMultipart20200610-4-1ofz1vc_html_478ff8bd95a3b178.png)
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/FIELD%20OPERATIVE.png)
 
 Scenario 4 - Site/Construction Manager
 
@@ -319,18 +308,18 @@ Construction / Site Manager
 - I want to be able to log all accident and near misses, including who was involved, where it was and the remedial action being taken
 - I want to be able to log all snags reworks and NCR&#39;s and this feedback to the plan to enable works to be re-planned if required
 
-1.
+
 # The end to end PPC Process (As-is)
 
 [Taken from the attached document](mailto:https://drive.google.com/open?id=1Ueko72yVeGzY6VNFXtpwomL9AQOsrQIA)
 
-![](RackMultipart20200610-4-1ofz1vc_html_391bae565363dd48.png)
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/end%20to%20end%20PPC%20process.png)
 
-High Level Overview
+# High Level Overview
 
-![](RackMultipart20200610-4-1ofz1vc_html_783e08d250682180.png)
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/high%20level%20overview.png)
 
-**Data Flow Diagram**
+<h4>Data Flow Diagram</h4>
 
 - How does 2/8 week look ahead get broken into work packages and distributed?
 - Is this done f2f and if so, does Power Project have the concept of a Work Package and resource allocation?
@@ -338,36 +327,36 @@ High Level Overview
 - Would we circumvent this process and synch work packages into eviFile and automate the reporting, DPA and issue management directly
 - Then report back through PowerBI
 
-1.
-# Security and Access Control
 
-  1.
-## Interface Security
+# 5. Security and Access Control
+
+  
+## 5.1 Interface Security
 
 Access to the eviFile application will be secured via username/password and 2FA along with HTTPS provided by the existing Web application interface. It is reliant on correct configuration of user permission in Web application. Row Level Security (RLS) also can be applied while developing the report in Power BI Desktop.
 
-  1.
-## Authentication
+  
+## 5.2 Authentication
 
 Access to the eviFile application and Power BI services will rely on existing authorisation configured in eviFile &amp; Microsoft Portal.
 
-  1.
-## Audits, Logs and Monitoring
+  
+## 5.3 Audits, Logs and Monitoring
 
 Access to the eviFile platform and any of the reporting outputs will be logged, and it can be viewed in eviFile Control Panel &amp; Power BI portal, or using PowerBICMlets.
 
-  1.
-## Access Control
+  
+## 5.4 Access Control
 
 The end user will need appropriate permission to access eviFile and any reports available and edit, delete or export any eviFile or report. It can be configured in the eviFile Control Panel or the Power BI platform based on the roles defined within eviFile.
 
 A Client Admin user role should be used to grant permission to the users.
 
-1.
-# Build and Deployment
 
-    1.
-### Phase 1 – Requirements Discovery
+# 6. Build and Deployment
+
+    
+### 6.1.1 Phase 1 – Requirements Discovery
  ![](RackMultipart20200610-4-1ofz1vc_html_325436111148f70a.gif)
 
 The eviFile BI team compiles requirements via interviews, to uncover areas where BI needs are not being met within the scope of a business intelligence environment. This may include surveys and interviews to understand reporting and analytical needs.
@@ -376,8 +365,8 @@ Constraints related to time, budget, and staffing are identified which serve to 
 
  ![](RackMultipart20200610-4-1ofz1vc_html_19672ca7626d3db.gif)
 
-    1.
-### Phase 2 – Strategic Prototyping
+    
+### 6.1.2 Phase 2 – Strategic Prototyping
 
 Explicitly seek out feedback from stakeholders during prototyping sessions, for the purpose of solidifying requirements, needs, and use cases related to:
 
@@ -387,8 +376,8 @@ Explicitly seek out feedback from stakeholders during prototyping sessions, for 
 - Report layout
 - Report interactivity needs (such as drill-down or drill-through)
 
-    1.
-### Phase 3 – Blueprinting
+    
+### 6.1.3 Phase 3 – Blueprinting
 
  ![](RackMultipart20200610-4-1ofz1vc_html_e4f8cb41d7b05991.gif)
 
@@ -408,8 +397,8 @@ Refinements to project scope and the project plan based on what was learned duri
 
  ![](RackMultipart20200610-4-1ofz1vc_html_6225d6d20e8aa0d9.gif)
 
-    1.
-### Phase 4 – Development
+    
+### 6.1.4 Phase 4 – Development
 
 Development activities including data integration processes, data modelling, semantic layer, and security. Various on-premises and cloud data sources populate a data warehouse built in SQL Server using dimensional modelling principles. Master Data Services (MDS) augments and standardizes data in the data warehouse.
 
@@ -427,8 +416,8 @@ The enterprise gateway is installed in the server environment to ensure that the
 
 Preparation of documentation, in accordance with IT standards.
 
-    1.
-### Phase 5 – Support, Training, and Expansion
+    
+### 6.1.5 Phase 5 – Support, Training, and Expansion
  ![](RackMultipart20200610-4-1ofz1vc_html_9daec5035650995f.gif)
 
 At this point, reports and dashboards can be consumed by authorized users in the Power BI Service, via the Web applications.
