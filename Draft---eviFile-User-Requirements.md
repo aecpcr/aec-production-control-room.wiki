@@ -364,10 +364,12 @@ The eviFile BI team compiles requirements via interviews, to uncover areas where
 
 Constraints related to time, budget, and staffing are identified which serve to drive the scope for this project.
 
- ![](RackMultipart20200610-4-1ofz1vc_html_19672ca7626d3db.gif)
+ 
 
     
 ### 6.1.2 Phase 2 – Strategic Prototyping
+
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/phase%202%20%E2%80%93%20Strategic%20Prototyping%20.png)
 
 Explicitly seek out feedback from stakeholders during prototyping sessions, for the purpose of solidifying requirements, needs, and use cases related to:
 
@@ -380,7 +382,7 @@ Explicitly seek out feedback from stakeholders during prototyping sessions, for 
     
 ### 6.1.3 Phase 3 – Blueprinting
 
- ![](RackMultipart20200610-4-1ofz1vc_html_e4f8cb41d7b05991.gif)
+ ![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Phase%203%20%E2%80%93%20Blueprinting%20.png)
 
 With the information in hand that was learned from prototyping, an assessment of the most appropriate technologies can be conducted. The following factors affect technology decisions including:
 
