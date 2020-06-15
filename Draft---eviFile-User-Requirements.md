@@ -373,7 +373,6 @@ A Client Admin user role should be used to grant permission to the users.
 
  ![](RackMultipart20200610-4-1ofz1vc_html_f3cc884aba181917.gif)
 
-Refinements to project scope and the project plan based on what was learned during prototyping sessions and the outcome of blueprinting activities.
 
  ![](RackMultipart20200610-4-1ofz1vc_html_6225d6d20e8aa0d9.gif)
 
