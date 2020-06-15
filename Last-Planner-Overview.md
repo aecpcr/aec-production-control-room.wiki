@@ -29,7 +29,10 @@ The fifth part of the Last Planner System focuses on learning from what the team
 ### Metrics
 The other learning opportunity provided by the Last Planner System is through the analysis of a few key metrics. One is Percent Plan Complete, a measurement of the percentage of weekly planned tasks that were completed as planned. Another is Tasks Made Ready, a measurement of the percent of tasks identified during phase planning that were ready to begin as planned. A third is Tasks Anticipated, a measurement of the number of tasks in a weekly plan that were identified in the look ahead plan.
 
-https://leanconstructionblog.com/What-is-the-Last-Planner-System.html
+Source: https://leanconstructionblog.com/What-is-the-Last-Planner-System.html
+
+![](https://raw.githubusercontent.com/mosment3DRepo/images/master/Screenshot_2020-06-15%20Last-Planner-Workbook-rev5%20pdf.png)
+Source: Page 9 https://www.leanconstruction.org/wp-content/uploads/2016/06/Last-Planner-Workbook-rev5.pdf
 
 ### Useful Resources
 https://leanconstruction.org.uk/wp-content/uploads/2018/10/Alan-Mossman-Last-Planner.pdf
