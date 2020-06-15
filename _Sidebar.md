@@ -1,6 +1,5 @@
 # Contents
-<h2>
-<h3><a href="#Document Introduction">1	Document Introduction	5</a><p>
+<h1><a href="#Home">Document Introduction	5</a><p>
 <a href="#Project overview">1.1	Project overview	5</a> <p>
 <a href="#Solutions Architecture"> 1.2	Solutions Architecture	6</a></p>
 <p><a href="#Document Purpose">1.3	Document Purpose	7 </a> <p></h3>
