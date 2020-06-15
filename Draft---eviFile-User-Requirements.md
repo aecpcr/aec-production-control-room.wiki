@@ -396,12 +396,9 @@ Preparation of documentation, in accordance with IT standards.
 
     
 ### 6.1.5 Phase 5 – Support, Training, and Expansion
- ![](RackMultipart20200610-4-1ofz1vc_html_9daec5035650995f.gif)
+ 
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Phase%205%20-%20Support%2C%20Training.png)
 
-At this point, reports and dashboards can be consumed by authorized users in the Power BI Service, via the Web applications.
 
-Based on feedback received from business users, incremental improvements and enhancements can be introduced. This may mean an additional data source, a new calculation, or new reports.
-
-Once value is being delivered, the solution remains being monitored. Ongoing training, support, and sharing of knowledge is important and should not be overlooked.
 
 Page **1** of **29**
