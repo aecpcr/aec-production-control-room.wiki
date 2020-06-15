@@ -383,17 +383,7 @@ Refinements to project scope and the project plan based on what was learned duri
 ![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Phase%204%20%E2%80%93%20Development%20.png)
 
 
-
- ![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Phase%204%20-%20Countinued.png)
-
-The eviFile development and BI team works with business users for user acceptance testing within the standard Development =\&gt; Staging =\&gt; Production cycle. Purpose of this step is to confirm what was developed meets the business needs. This often includes one iteration of an overall solution, in an effort to frequently deliver small components of the solution.
-
-Within the Power BI Service, relevant group workspace(s) are created, and membership is defined for each group to ensure only selected group members can view the reports and dashboards. Group setup and membership is handled by the eviFile BI Team.
-
-The enterprise gateway is installed in the server environment to ensure that the connectivity functionality works as intended. Queries will pass the effective username which will invoke the roles set up in Web Application for implementing row-level security.
-
-Preparation of documentation, in accordance with IT standards.
-
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Phase%204%20-%20Countinued%20.png)
     
 ### 6.1.5 Phase 5 – Support, Training, and Expansion
  
