@@ -73,11 +73,7 @@ This document lists the end-user requirements as well as individual system requi
    1. Subcontract Labourers
    1. Supervisors
    1. Stores Staff
-   1. 
-   1.
 
-1.
-1.
 
 ## User Journeys
 
