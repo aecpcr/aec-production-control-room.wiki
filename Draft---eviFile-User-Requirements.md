@@ -359,40 +359,17 @@ A Client Admin user role should be used to grant permission to the users.
 ### 6.1.1 Phase 1 – Requirements Discovery
 
 ![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Phase%201%20%E2%80%93%20Requirements%20Discovery%20.png)
-
-The eviFile BI team compiles requirements via interviews, to uncover areas where BI needs are not being met within the scope of a business intelligence environment. This may include surveys and interviews to understand reporting and analytical needs.
-
-Constraints related to time, budget, and staffing are identified which serve to drive the scope for this project.
-
- 
-
     
 ### 6.1.2 Phase 2 – Strategic Prototyping
 
 ![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/phase%202%20%E2%80%93%20Strategic%20Prototyping%20.png)
-
-Explicitly seek out feedback from stakeholders during prototyping sessions, for the purpose of solidifying requirements, needs, and use cases related to:
-
-- Data sources, structure, completeness, complexity (data profiling)
-- Semantic interface (field names, hierarchies, data groupings)
-- Calculations and business rules
-- Report layout
-- Report interactivity needs (such as drill-down or drill-through)
 
     
 ### 6.1.3 Phase 3 – Blueprinting
 
  ![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Phase%203%20%E2%80%93%20Blueprinting%20.png)
 
-With the information in hand that was learned from prototyping, an assessment of the most appropriate technologies can be conducted. The following factors affect technology decisions including:
 
-New data source(s)
-
-- A complete or partial data model, including naming conventions
-- Rules for business calculations and hierarchies
-- A proper way to visualize the data
-- Use cases which will may influence security or deployment decisions
-- Specific needs such as exporting, drill-down interactivity, or automated scheduling
 
  ![](RackMultipart20200610-4-1ofz1vc_html_f3cc884aba181917.gif)
 
@@ -403,13 +380,11 @@ Refinements to project scope and the project plan based on what was learned duri
     
 ### 6.1.4 Phase 4 – Development
 
-Development activities including data integration processes, data modelling, semantic layer, and security. Various on-premises and cloud data sources populate a data warehouse built in SQL Server using dimensional modelling principles. Master Data Services (MDS) augments and standardizes data in the data warehouse.
+![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Phase%204%20%E2%80%93%20Development%20.png)
 
-All calculations required for reporting are part of the Tabular model and are developed as DAX formulas. Row-level security is implemented within application roles for security of the data displayed on reports.
 
-Power BI report views are created in Power BI Desktop and/or directly in the Power BI Service, typically leveraging the source data via live connection from the tabular model. In this situation, it is very important to expose all useful items in the page filters, so the report is useful for the greatest number of uses. Once the reports are published in the Power BI Service, a dashboard is created which focuses on the most important information.
 
- ![](RackMultipart20200610-4-1ofz1vc_html_e3900a98f1d468f4.gif)
+ ![](https://raw.githubusercontent.com/aecpcr/aec-production-control-room/master/image/Phase%204%20-%20Countinued.png)
 
 The eviFile development and BI team works with business users for user acceptance testing within the standard Development =\&gt; Staging =\&gt; Production cycle. Purpose of this step is to confirm what was developed meets the business needs. This often includes one iteration of an overall solution, in an effort to frequently deliver small components of the solution.
 
