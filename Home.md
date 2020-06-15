@@ -16,6 +16,14 @@ This document lists the end-user requirements as well as individual system requi
    1. Client Representative
    1. HSE Representative
    1. External Quality & Assurance
+1. Contractor Central Head Office
+   1. Commercial Director
+   1. Planning Director
+   1. H&S Director
+   1. HR Director 
+   1. Digital Director
+   1. Project Director
+   1. Procurement Director
 1. Director Level Project Staff
    1. Project Director/Manager
    1. Planning Director/Manager
@@ -25,6 +33,7 @@ This document lists the end-user requirements as well as individual system requi
    1. Construction/Engineering Director/Manager
    1. Finance Director/Manager
    1. BIM/Digital Director
+   1. Delivery Director
 1. Sectional Management
    1. Project Manager
    1. Planner
@@ -44,7 +53,6 @@ This document lists the end-user requirements as well as individual system requi
    1. Civil Engineer
    1. Architect
    1. BIM Manager
-   1. 
 1. Subcontracter Management Teams
    1. As Above
 1. Office Team
